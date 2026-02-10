@@ -1,3 +1,6 @@
+<img width="1919" height="1040" alt="image" src="https://github.com/user-attachments/assets/ac733e24-cb78-4fdf-a58f-1e76dc38b6b3" />
+
+
 #  Customer Churn Analysis Report
 
 ## 1. **Objective**
