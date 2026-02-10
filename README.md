@@ -1,8 +1,4 @@
-Nice — this is where your project turns into a proper **Business Analyst case study**. Here’s a complete, professional report based on your dashboard.
-
----
-
-# 📊 Customer Churn Analysis Report
+#  Customer Churn Analysis Report
 
 ## 1. **Objective**
 
@@ -94,7 +90,3 @@ Use customer behavior signals (low usage, complaints, payment delays) to identif
 ## 9. **Conclusion**
 
 The primary issue identified is **customer retention**, not acquisition. Customers are joining but failing to stay engaged over time. By focusing on mid-lifecycle retention strategies, improving service value, and enhancing customer experience, the organization can reduce churn, lower losses, and improve overall profitability.
-
----
-
-This is exactly the level of write-up expected in **BA portfolios and interviews**. If you want, I can shorten this into a **1-page executive summary** too.
